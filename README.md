@@ -24,7 +24,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://awcode.mu.id/" target="_blank">
+  <a href="https://awcode.my.id/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-15803d?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/AWCODE13" target="_blank">
