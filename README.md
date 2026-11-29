@@ -5,7 +5,7 @@
 ## 📌 About Me
 - 💡 **Information Systems Student** based in **Yogyakarta, Indonesia**.
 - 🚀 Exploring **Web & Mobile Development**, building practical applications, and learning new technologies.
-- 🌐 Portfolio: [portobiassakian.netlify.app](https://portobiassakian.netlify.app/)
+- 🌐 Portfolio: [awcode.my.id](https://awcode.my.id/)
 - 🛵 Featured Project: [Catatan Ojol (PWA)](https://awcode13.github.io/catatan-ojol/) — Offline-first web app untuk mencatat keuangan, shift, & analitik driver ojol.
 
 ## 📊 GitHub Stats
