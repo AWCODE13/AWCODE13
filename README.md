@@ -10,16 +10,16 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AWCODE13&show_icons=true&theme=nightowl&hide_border=true" alt="AWCODE13's GitHub Stats" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AWCODE13&theme=nightowl" alt="AWCODE13's Profile Summary & Activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AWCODE13&theme=nightowl" alt="AWCODE13's GitHub Stats" height="175" />
   <img src="https://streak-stats.demolab.com/?user=AWCODE13&theme=nightowl&hide_border=true&cache_seconds=86400" alt="AWCODE13's GitHub Streak" height="175" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AWCODE13&layout=compact&theme=nightowl&hide_border=true" alt="AWCODE13's Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AWCODE13&theme=tokyo-night&hide_border=true&area=true" alt="AWCODE13's Activity Graph" width="100%" />
 </p>
 
 ## 🔗 Connect with Me
