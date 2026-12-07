@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AWCODE13&layout=compact&theme=nightowl&hide_border=true" alt="AWCODE13's Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AWCODE13&theme=nightowl" alt="AWCODE13's Top Languages" />
 </p>
 
 ## 🔗 Connect with Me
