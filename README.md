@@ -5,7 +5,7 @@
 ## 📌 About Me
 - 💡 **Information Systems Student** based in **Yogyakarta, Indonesia**.
 - 🚀 Exploring **Web & Mobile Development**, building practical applications, and learning new technologies.
-- 🌐 Portfolio: [awcode.my.id](https://awcode.me/)
+- 🌐 Portfolio: [awcode.me](https://awcode.me/)
 - 🛵 Featured Project: [Catatan Ojol (PWA)](https://awcode13.github.io/catatan-ojol/) — Offline-first web app untuk mencatat keuangan, shift, & analitik driver ojol.
 
 ## 📊 GitHub Stats
@@ -30,7 +30,7 @@
   <a href="https://github.com/AWCODE13" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-AWCODE13-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:arkinwibo@students.amikom.ac.id" target="_blank">
+  <a href="mailto:arkianwibowo13@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
