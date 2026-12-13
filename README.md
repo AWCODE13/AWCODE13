@@ -6,7 +6,6 @@
 - 💡 **Information Systems Student** based in **Yogyakarta, Indonesia**.
 - 🚀 Exploring **Web & Mobile Development**, building practical applications, and learning new technologies.
 - 🌐 Portfolio: [awcode.me](https://awcode.me/)
-- 🛵 Featured Project: [Catatan Ojol (PWA)](https://awcode13.github.io/catatan-ojol/) — Offline-first web app untuk mencatat keuangan, shift, & analitik driver ojol.
 
 ## 📊 GitHub Stats
 <p align="center">
