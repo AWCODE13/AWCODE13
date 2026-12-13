@@ -5,7 +5,7 @@
 ## 📌 About Me
 - 💡 **Information Systems Student** based in **Yogyakarta, Indonesia**.
 - 🚀 Exploring **Web & Mobile Development**, building practical applications, and learning new technologies.
-- 🌐 Portfolio: [awcode.my.id](https://awcode.my.id/)
+- 🌐 Portfolio: [awcode.my.id](https://awcode.me/)
 - 🛵 Featured Project: [Catatan Ojol (PWA)](https://awcode13.github.io/catatan-ojol/) — Offline-first web app untuk mencatat keuangan, shift, & analitik driver ojol.
 
 ## 📊 GitHub Stats
@@ -24,7 +24,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://awcode.my.id/" target="_blank">
+  <a href="https://awcode.me/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-15803d?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/AWCODE13" target="_blank">
